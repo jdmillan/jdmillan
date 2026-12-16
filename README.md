@@ -1,32 +1,32 @@
 <img src="banner.svg" alt="Juan Cabrera: CS student at St. John's University, U.S. Navy veteran, Queens, NY" width="100%">
 
 <p>
-  <a href="https://jdmillan.github.io"><img src="https://img.shields.io/badge/Portfolio-jdmillan.github.io-7c3aed?style=for-the-badge" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/juan-cabrera-b85b81369"><img src="https://img.shields.io/badge/LinkedIn-Juan_Cabrera-6d28d9?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:jdcm0212@gmail.com"><img src="https://img.shields.io/badge/Email-jdcm0212%40gmail.com-5b21b6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://jdmillan.github.io"><img src="https://img.shields.io/badge/Portfolio-jdmillan.github.io-7c3aed?style=flat" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/juan-cabrera-b85b81369"><img src="https://img.shields.io/badge/LinkedIn-Juan_Cabrera-6d28d9?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:jdcm0212@gmail.com"><img src="https://img.shields.io/badge/Email-jdcm0212%40gmail.com-5b21b6?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 <p><a href="#highlights">Highlights</a> · <a href="#projects">Projects</a> · <a href="#experience">Experience</a> · <a href="#tech-stack">Tech stack</a> · <a href="#education">Education</a></p>
 
-### Hi, I'm Juan 👋
+### About
 
 I build software I wish already existed: web apps, 3D games in the browser, and small recommendation engines.
 Before code, I spent five years in the U.S. Navy keeping real-time data networks running for an aircraft carrier strike group.
 
-> 💜 **Open to software engineering and data internships.**
+> **Open to software engineering and data internships.**
 
 ## Highlights
 
-- 🎖️ **5 years in the U.S. Navy** (2019–2024), Operations Specialist Second Class (E-5)
-- 👥 **Led a 10-person network operations team** across two deployments, supporting 5,000+ people
-- 🏅 **Navy and Marine Corps Achievement Medal** for leadership, technical skill and cybersecurity performance
-- 🔐 **Held a Secret security clearance** (2019–2024)
-- 🗺️ **Built a 1:1 3D model of my campus** from lidar and city building data, [playable in the browser](https://stjohnsnysimulator.vercel.app)
-- 🌎 **Bilingual:** English and Spanish
+- **5 years in the U.S. Navy** (2019–2024), Operations Specialist Second Class (E-5)
+- **Led a 10-person network operations team** across two deployments, supporting 5,000+ people
+- **Navy and Marine Corps Achievement Medal** for leadership, technical skill and cybersecurity performance
+- **Held a Secret security clearance** (2019–2024)
+- **Built a 1:1 3D model of my campus** from lidar and city building data, [playable in the browser](https://stjohnsnysimulator.vercel.app)
+- **Bilingual:** English and Spanish
 
 ## Projects
 
-### 🏫 [St. John's NY Simulator](https://github.com/jdmillan/stjohnsnysimulator) · [play it live ↗](https://stjohnsnysimulator.vercel.app)
+### [St. John's NY Simulator](https://github.com/jdmillan/stjohnsnysimulator) · [play it live](https://stjohnsnysimulator.vercel.app)
 A walkable 1:1 3D model of the St. John's University Queens campus that runs in the browser.
 - Terrain from USGS 1 m lidar elevation data; building heights from NYC Building Footprints and OpenStreetMap
 - A Python bake step turns the map data into a compact world file; three.js renders it with no build step
@@ -34,17 +34,17 @@ A walkable 1:1 3D model of the St. John's University Queens campus that runs in 
 
 <sub>An unofficial student project, not affiliated with St. John's University.</sub>
 
-### 🍜 Craver · *in progress* · [details ↗](https://jdmillan.github.io/#work)
+### Craver · *in progress* · [details](https://jdmillan.github.io/#work)
 A this-or-that food picker that matches your craving to real restaurants in Queens and Brooklyn.
 - 149 restaurants, each scored as a 10-dimension flavor vector
 - Six rounds of picks, then results ranked by cosine similarity and sorted by distance (browser geolocation + haversine)
 
-### 🎯 Aim Trainer · [details ↗](https://jdmillan.github.io/#work)
+### Aim Trainer · [details](https://jdmillan.github.io/#work)
 A first-person 3D aim trainer in the browser.
 - Three.js and WebGL with WASD movement, pointer-lock mouse aim and raycast hit detection
 - Target spawns that scale to the player's field of view, plus a live HUD and end-of-session stats
 
-### 💻 [Personal portfolio](https://jdmillan.github.io) · [source](https://github.com/jdmillan/jdmillan.github.io)
+### [Personal portfolio](https://jdmillan.github.io) · [source](https://github.com/jdmillan/jdmillan.github.io)
 My site, with my full experience, projects and contact info. Hosted on GitHub Pages.
 
 ## Experience
@@ -56,7 +56,7 @@ My site, with my full experience, projects and contact info. Hosted on GitHub Pa
 - Briefed the admiral and senior staff daily with data and incident reports for time-critical decisions
 - Trained junior team members on network security, encryption and handling sensitive information
 
-<sub>[Full experience on my portfolio ↗](https://jdmillan.github.io/#journey) · [LinkedIn ↗](https://www.linkedin.com/in/juan-cabrera-b85b81369)</sub>
+<sub>[Full experience on my portfolio](https://jdmillan.github.io/#journey) · [LinkedIn](https://www.linkedin.com/in/juan-cabrera-b85b81369)</sub>
 
 ## Tech stack
 
@@ -79,8 +79,8 @@ My site, with my full experience, projects and contact info. Hosted on GitHub Pa
 ## Education
 
 **B.S. Computer Science · St. John's University** · expected 2028  
-<sub>Data Structures & Algorithms · Computer Architecture & Digital Logic · Computer Programming I & II · [honors ↗](https://jdmillan.github.io/#credentials)</sub>
+<sub>Data Structures & Algorithms · Computer Architecture & Digital Logic · Computer Programming I & II · [honors](https://jdmillan.github.io/#credentials)</sub>
 
 ---
 
-<p align="center"><sub>💜 Off the clock: motorcycles 🏍️ · soccer ⚽ · video games 🎮 · the gym 🏋️</sub></p>
+<p align="center"><sub>Outside of work: motorcycles · soccer · video games · the gym</sub></p>

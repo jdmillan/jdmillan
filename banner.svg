@@ -16,10 +16,10 @@
   <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
   <rect width="1200" height="300" rx="16" fill="url(#grid)"/>
   <rect width="1200" height="300" rx="16" fill="url(#glow)"/>
-  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
-    <text x="64" y="118" fill="#ede9fe" font-size="22" letter-spacing="4" font-weight="600">SOFTWARE · DATA · SYSTEMS</text>
-    <text x="64" y="186" fill="#ffffff" font-size="64" font-weight="700">Juan Cabrera</text>
-    <text x="64" y="232" fill="#ddd6fe" font-size="24">CS student at St. John's University · U.S. Navy veteran · Queens, NY</text>
+  <g font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif">
+    <text x="64" y="118" fill="#ede9fe" font-size="18" letter-spacing="6" font-weight="400">SOFTWARE · DATA · SYSTEMS</text>
+    <text x="64" y="186" fill="#ffffff" font-size="68" font-weight="400" letter-spacing="1">Juan Cabrera</text>
+    <text x="64" y="232" fill="#ddd6fe" font-size="22" font-style="italic">CS student at St. John's University · U.S. Navy veteran · Queens, NY</text>
   </g>
   <g fill="none" stroke="#c4b5fd" stroke-opacity="0.55" stroke-width="2">
     <circle cx="1030" cy="150" r="70"/>
