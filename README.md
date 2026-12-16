@@ -21,13 +21,14 @@ Before code, I spent five years in the U.S. Navy keeping real-time data networks
 - **Led a 10-person network operations team** across two deployments, supporting 5,000+ people
 - **Navy and Marine Corps Achievement Medal** for leadership, technical skill and cybersecurity performance
 - **Held a Secret security clearance** (2019–2024)
-- **Built a 1:1 3D model of my campus** from lidar and city building data, [playable in the browser](https://stjohnsnysimulator.vercel.app)
+- **Contributor to [Stanford Simulator](https://stanfordsimulator.com/world/)**, a growing network of explorable 3D campus web apps (99+ schools): I built and added the St. John's University campus
 - **Bilingual:** English and Spanish
 
 ## Projects
 
 ### [St. John's NY Simulator](https://github.com/jdmillan/stjohnsnysimulator) · [play it live](https://stjohnsnysimulator.vercel.app)
 A walkable 1:1 3D model of the St. John's University Queens campus that runs in the browser.
+My contribution to [Stanford Simulator](https://stanfordsimulator.com/world/), a project that lets students add their schools to one shared map so anyone can explore them as web apps. St. John's is listed there under my name.
 - Terrain from USGS 1 m lidar elevation data; building heights from NYC Building Footprints and OpenStreetMap
 - A Python bake step turns the map data into a compact world file; three.js renders it with no build step
 - Walk, run, bike and sit around campus
