@@ -6,6 +6,8 @@
   <a href="mailto:jdcm0212@gmail.com"><img src="https://img.shields.io/badge/Email-jdcm0212%40gmail.com-5b21b6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
+<p><a href="#highlights">Highlights</a> · <a href="#projects">Projects</a> · <a href="#experience">Experience</a> · <a href="#tech-stack">Tech stack</a> · <a href="#education">Education</a></p>
+
 ### Hi, I'm Juan 👋
 
 I build software I wish already existed: web apps, 3D games in the browser, and small recommendation engines.
@@ -32,15 +34,18 @@ A walkable 1:1 3D model of the St. John's University Queens campus that runs in 
 
 <sub>An unofficial student project, not affiliated with St. John's University.</sub>
 
-### 🍜 Craver · *in progress*
+### 🍜 Craver · *in progress* · [details ↗](https://jdmillan.github.io/#work)
 A this-or-that food picker that matches your craving to real restaurants in Queens and Brooklyn.
 - 149 restaurants, each scored as a 10-dimension flavor vector
 - Six rounds of picks, then results ranked by cosine similarity and sorted by distance (browser geolocation + haversine)
 
-### 🎯 Aim Trainer
+### 🎯 Aim Trainer · [details ↗](https://jdmillan.github.io/#work)
 A first-person 3D aim trainer in the browser.
 - Three.js and WebGL with WASD movement, pointer-lock mouse aim and raycast hit detection
 - Target spawns that scale to the player's field of view, plus a live HUD and end-of-session stats
+
+### 💻 [Personal portfolio](https://jdmillan.github.io) · [source](https://github.com/jdmillan/jdmillan.github.io)
+My site, with my full experience, projects and contact info. Hosted on GitHub Pages.
 
 ## Experience
 
@@ -50,6 +55,8 @@ A first-person 3D aim trainer in the browser.
 - Monitored traffic, validated messages and checked encryption to protect classified networks
 - Briefed the admiral and senior staff daily with data and incident reports for time-critical decisions
 - Trained junior team members on network security, encryption and handling sensitive information
+
+<sub>[Full experience on my portfolio ↗](https://jdmillan.github.io/#journey) · [LinkedIn ↗](https://www.linkedin.com/in/juan-cabrera-b85b81369)</sub>
 
 ## Tech stack
 
@@ -72,7 +79,7 @@ A first-person 3D aim trainer in the browser.
 ## Education
 
 **B.S. Computer Science · St. John's University** · expected 2028  
-<sub>Data Structures & Algorithms · Computer Architecture & Digital Logic · Computer Programming I & II</sub>
+<sub>Data Structures & Algorithms · Computer Architecture & Digital Logic · Computer Programming I & II · [honors ↗](https://jdmillan.github.io/#credentials)</sub>
 
 ---
 
