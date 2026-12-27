@@ -40,11 +40,6 @@ A this-or-that food picker that matches your craving to real restaurants in Quee
 - 149 restaurants, each scored as a 10-dimension flavor vector
 - Six rounds of picks, then results ranked by cosine similarity and sorted by distance (browser geolocation + haversine)
 
-### Aim Trainer · [details](https://jdmillan.github.io/#work)
-A first-person 3D aim trainer in the browser.
-- Three.js and WebGL with WASD movement, pointer-lock mouse aim and raycast hit detection
-- Target spawns that scale to the player's field of view, plus a live HUD and end-of-session stats
-
 ### [Personal portfolio](https://jdmillan.github.io) · [source](https://github.com/jdmillan/jdmillan.github.io)
 My site, with my full experience, projects and contact info. Hosted on GitHub Pages.
 
