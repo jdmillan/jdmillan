@@ -36,10 +36,11 @@ My contribution to [Stanford Simulator](https://stanfordsimulator.com/world/), a
 <sub>An unofficial student project, not affiliated with St. John's University.</sub>
 
 ### [vodreview.gg](https://github.com/jdmillan/vodreview.gg) · *in progress*
-A VALORANT tool that shows you why you died, then what a pro did from the same spot.
+A VALORANT tool that reviews the decision behind a death: what you chose, why it was a mistake, what you could have known, and how pros handled similar situations.
 - FastAPI endpoint that turns a short clip into a 74-slot record of the round, using ffmpeg frames and a vision model (Claude)
 - Every AI answer is checked against a fixed form, and anything it can't see is marked unknown instead of guessed
-- Plain-code matching against pro rounds tagged by hand; accuracy on real clips is the next test
+- Plain-code matching against pro rounds tagged by hand
+- Next: measure accuracy on real clips, then explore neural networks that group similar situations and learn enemy tendencies
 
 ### Craver · *in progress* · [details](https://jdmillan.github.io/#work)
 A this-or-that food picker that matches your craving to real restaurants in Queens and Brooklyn.
