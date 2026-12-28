@@ -40,6 +40,7 @@ A VALORANT tool that reviews the decision behind a death: what you chose, why it
 - FastAPI endpoint that turns a short clip into a 74-slot record of the round, using ffmpeg frames and a vision model (Claude)
 - Every AI answer is checked against a fixed form, and anything it can't see is marked unknown instead of guessed
 - Plain-code matching against pro rounds tagged by hand
+- Deep learning finds the facts; readable rules and real pro clips explain the advice, so there is always a reason behind it
 - Next: measure accuracy on real clips and zoom in on the minimap, then train models in Google Colab to group similar situations, learn enemy tendencies and show how often pros made each choice
 
 ### Craver · *in progress* · [details](https://jdmillan.github.io/#work)
