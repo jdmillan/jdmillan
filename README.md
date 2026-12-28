@@ -40,7 +40,7 @@ A VALORANT tool that reviews the decision behind a death: what you chose, why it
 - FastAPI endpoint that turns a short clip into a 74-slot record of the round, using ffmpeg frames and a vision model (Claude)
 - Every AI answer is checked against a fixed form, and anything it can't see is marked unknown instead of guessed
 - Plain-code matching against pro rounds tagged by hand
-- Next: measure accuracy on real clips, then explore neural networks that group similar situations and learn enemy tendencies
+- Next: measure accuracy on real clips and zoom in on the minimap, then train models in Google Colab to group similar situations, learn enemy tendencies and show how often pros made each choice
 
 ### Craver · *in progress* · [details](https://jdmillan.github.io/#work)
 A this-or-that food picker that matches your craving to real restaurants in Queens and Brooklyn.
